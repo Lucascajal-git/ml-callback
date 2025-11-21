@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Callback</title>
+</head>
+<body>
+<script>
+    // Captura o "code" enviado pelo Mercado Livre
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("code");
+
+    if (code) {
+        // Mostra o code na tela
+        document.body.innerHTML = "<h2>Seu code:</h2><p>" + code + "</p>";
+    } else {
+        document.body.innerHTML = "Nenhum code recebido.";
+    }
+</script>
+</body>
+</html>
